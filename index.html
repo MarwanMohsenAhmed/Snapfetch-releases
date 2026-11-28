@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapFetch — Lightweight Android Media Player, Resumable Downloader &amp; Video Compressor</title>
+  <meta name="description" content="Download SnapFetch APK for Android 8.0+. Offline-first Media3 player, resumable HTTP Range &amp; HLS downloader across 12 platforms, hardware video compressor, and PIN-protected Vault built for low-RAM phones.">
+  <meta property="og:title" content="SnapFetch for Android — Offline Media Player, Downloader &amp; Compressor">
+  <meta property="og:description" content="Lightweight, ad-free Android media downloader, Media3 video player, and hardware compressor engineered for 2 GB RAM devices.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/snapfetch-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#download" class="brand">
+        <img src="assets/snapfetch-logo.png" alt="SnapFetch logo" class="brand-logo">
+        <span>SnapFetch</span>
+        <span class="version-pill" id="headerVersionPill">v1.0.34</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#sites" data-i18n="navSites">Supported Sites</a>
+        <a href="#howto" data-i18n="navHowto">How-To</a>
+        <a href="#changelog" data-i18n="navChangelog">Changelog</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Switch theme">☀ Light</button>
+        <button type="button" class="icon-btn" id="langToggleBtn" aria-label="Switch language">عربي</button>
+        <a href="#download" class="btn-primary" data-i18n="downloadBtn">Download APK</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#download" data-i18n="downloadBtn">Download APK</a>
+      <a href="#features" data-i18n="navFeatures">Features</a>
+      <a href="#sites" data-i18n="navSites">Supported Sites</a>
+      <a href="#howto" data-i18n="navHowto">How-To</a>
+      <a href="#changelog" data-i18n="navChangelog">Changelog</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="download">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">Android 8.0+ · Built for 2 GB RAM phones</span>
+          </div>
+          <h1>
+            <span data-i18n="heroTitlePre">Offline-first media player, </span>
+            <span class="hero-highlight" data-i18n="heroTitleMark">resumable downloader</span>
+            <span data-i18n="heroTitlePost"> &amp; compressor.</span>
+          </h1>
+          <p class="hero-sub" data-i18n="heroSub">
+            SnapFetch brings pure-Kotlin 12-platform extraction, a low-RAM Media3 video/audio player, resumable HTTP Range &amp; HLS downloads, hardware video compression, and a PIN-protected Vault into one lightweight, ad-free Android app.
+          </p>
+
+          <div class="download-card">
+            <div class="dl-top">
+              <div class="dl-meta">
+                <div class="dl-version" id="dlVersionText">SnapFetch v1.0.34 (v1.0.0-build.34)</div>
+                <div class="dl-sub" id="dlSubText">Build #34 · Signed Release APK · Android 8.0+ (API 26–36)</div>
+              </div>
+              <span class="live-status" id="liveStatusBadge">Pinned · build.34</span>
+            </div>
+
+            <div class="dl-buttons">
+              <a id="primaryDownloadBtn" class="btn-primary btn-lg" href="https://github.com/MarwanMohsenAhmed/Snapfetch-releases/releases/download/v1.0.0-build.34/SnapFetch-v1.0.0-build.34.apk" target="_blank" rel="noopener noreferrer" data-i18n="dlPrimary">Download Latest APK</a>
+              <a class="btn-secondary btn-lg" href="https://github.com/MarwanMohsenAhmed/Snapfetch-releases/releases" target="_blank" rel="noopener noreferrer" data-i18n="dlAll">All Releases</a>
+            </div>
+
+            <div class="sha-row">
+              <span class="sha-text" id="shaValueText">SHA-256: Verified automatically via latest.json &amp; APK signing digest</span>
+              <button type="button" class="copy-btn" id="copyShaBtn" data-i18n="copyBtn">Copy</button>
+            </div>
+          </div>
+
+          <div class="spec-pills">
+            <span class="spec-pill">Android 8.0–16 (API 26–36)</span>
+            <span class="spec-pill">12 MiB Low-RAM Player</span>
+            <span class="spec-pill">R8 Shrunk APK</span>
+            <span class="spec-pill">Zero Ads &amp; Trackers</span>
+            <span class="spec-pill">EN · AR (RTL) · ES · FR · PT</span>
+          </div>
+        </div>
+
+        <div class="phone-wrap">
+          <div class="phone-frame" aria-label="Interactive SnapFetch app preview">
+            <div class="phone-notch"><span></span></div>
+            <div class="phone-body">
+              <div class="phone-header">
+                <div class="phone-brand">
+                  <img src="assets/snapfetch-logo.png" alt="SnapFetch icon">
+                  <span>SnapFetch</span>
+                </div>
+                <span class="version-pill">Lite Core</span>
+              </div>
+
+              <div class="phone-tabs" role="tablist" aria-label="App preview screens">
+                <button type="button" class="phone-tab active" data-phone-tab="player">Player</button>
+                <button type="button" class="phone-tab" data-phone-tab="downloads">Queue</button>
+                <button type="button" class="phone-tab" data-phone-tab="compress">Compress</button>
+                <button type="button" class="phone-tab" data-phone-tab="vault">Vault</button>
+              </div>
+
+              <div id="phoneScreenContent"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="featuresKicker">What SnapFetch Does</div>
+          <h2 data-i18n="featuresTitle">Engineered for low-RAM, low-storage Android devices</h2>
+          <p class="section-desc" data-i18n="featuresDesc">No bloat, no ads, no native binary crashes. Every subsystem is tuned to stay fast and stable on entry-level phones.</p>
+        </div>
+        <div class="features-grid" id="featuresGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sites">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="sitesKicker">12 Platforms Supported</div>
+          <h2 data-i18n="sitesTitle">Pure-Kotlin extraction across your favorite sites</h2>
+          <p class="section-desc" data-i18n="sitesDesc">Paste any link, share directly from another app, or search inside SnapFetch. Click a platform to view its download guide.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button type="button" class="filter-pill active" data-site-cat="All">All (12)</button>
+            <button type="button" class="filter-pill" data-site-cat="Video">Video</button>
+            <button type="button" class="filter-pill" data-site-cat="Short-Form">Short-Form</button>
+            <button type="button" class="filter-pill" data-site-cat="Audio">Audio</button>
+            <button type="button" class="filter-pill" data-site-cat="Direct">Direct URLs</button>
+          </div>
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Filter platforms…" aria-label="Filter supported platforms">
+        </div>
+
+        <div class="sites-grid" id="sitesGrid"></div>
+        <div class="site-detail-panel" id="siteDetailPanel"></div>
+      </div>
+    </section>
+
+    <section class="section" id="howto">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="howtoKicker">Quick Start &amp; Verification</div>
+          <h2 data-i18n="howtoTitle">Install, share, and verify in under a minute</h2>
+          <p class="section-desc" data-i18n="howtoDesc">SnapFetch is distributed as a signed APK directly from GitHub Releases with built-in auto-updates.</p>
+        </div>
+
+        <div class="howto-tabs">
+          <button type="button" class="filter-pill active" data-howto-tab="install">Install APK</button>
+          <button type="button" class="filter-pill" data-howto-tab="share">Share from Any App</button>
+          <button type="button" class="filter-pill" data-howto-tab="verify">Verify SHA-256</button>
+          <button type="button" class="filter-pill" data-howto-tab="updates">Auto-Updates</button>
+        </div>
+
+        <div class="howto-box" id="howtoContent"></div>
+      </div>
+    </section>
+
+    <section class="section" id="changelog">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="changelogKicker">Release History</div>
+          <h2 data-i18n="changelogTitle">Recent builds &amp; improvements</h2>
+          <p class="section-desc" data-i18n="changelogDesc">Track security hardening, extractor rewrites, muxer stability, and updater upgrades across builds.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button type="button" class="filter-pill active" data-changelog-cat="all">All Builds</button>
+            <button type="button" class="filter-pill" data-changelog-cat="downloader">Mux &amp; Updater</button>
+            <button type="button" class="filter-pill" data-changelog-cat="extractor">Extractors</button>
+            <button type="button" class="filter-pill" data-changelog-cat="security">Security</button>
+          </div>
+        </div>
+
+        <div class="changelog-list" id="changelogList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="faqKicker">Common Questions</div>
+          <h2 data-i18n="faqTitle">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="stackKicker">Open Android Stack</div>
+          <h2 data-i18n="stackTitle">Zero ads, zero trackers, transparent tech stack</h2>
+          <p class="section-desc" data-i18n="stackDesc">Built with modern AndroidX libraries, R8 shrinking, global HTTPS enforcement, and disabled cloud backup.</p>
+        </div>
+        <div class="stack-grid">
+          <span class="stack-chip">Kotlin 2.4 + Coroutines</span>
+          <span class="stack-chip">Jetpack Compose &amp; Material 3</span>
+          <span class="stack-chip">AndroidX Media3 (ExoPlayer + Transformer)</span>
+          <span class="stack-chip">AndroidX Room &amp; DataStore</span>
+          <span class="stack-chip">AndroidX WorkManager</span>
+          <span class="stack-chip">OkHttp + Resilient DoH DNS</span>
+          <span class="stack-chip">Coil Low-RAM Image Loader</span>
+          <span class="stack-chip">PBKDF2-HMAC-SHA256 Vault PIN</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>SnapFetch</strong> · Lite Core Edition · Android 8.0+ (API 26–36)
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/MarwanMohsenAhmed/Snapfetch-releases/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+        <a href="https://github.com/MarwanMohsenAhmed/Snapfetch-releases/releases/latest/download/latest.json" target="_blank" rel="noopener noreferrer">latest.json</a>
+        <a href="#download">Download</a>
+        <a href="#changelog">Changelog</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
